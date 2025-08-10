@@ -1,0 +1,74 @@
+.sec2{
+    background-image:url(cake.webp) ;
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+    font-size: 25px;
+}
+.box h1{
+    font-size: 100px;
+}
+.box{
+    text-align: center;
+}
+.sec3{
+    background-color: black;
+    height: 300px;
+    background-size: cover;
+    text-align: center;
+    color: bisque;
+    padding: 100px 0;
+    font-size: 25px;
+}
+.sec4{
+    background-image: url(juice.jfif);
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+}
+.sec5{
+    background-image: url(catering.avif);
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+}
+.sec6{
+    background-color: rgb(131, 56, 56);
+    height: 300px;
+    background-size: cover;
+    text-align: center;
+    color: black;
+    padding: 100px 0;
+    font-size: 25px;
+}
+.sec7{
+    background-image: url(falooda.jpg);
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+
+
+}
+.sec8{
+    background-image: url(shakes.webp);
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+
+}
+.sec9{
+    background-color: white;
+    height: 300px;
+    background-size: cover;
+    text-align: center;
+    color: brown;
+    padding: 100px 0;
+    font-size: 25px;
+
+}
+.sec10{
+    background-image: url(image.webp);
+    padding: 250px 0;
+    background-size: cover;
+    background-position: center;
+}
